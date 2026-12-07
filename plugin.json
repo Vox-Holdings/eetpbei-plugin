@@ -1,0 +1,18 @@
+{
+  "name": "eetpbei",
+  "displayName": "EETPBEI (Prompt Enhancer)",
+  "version": "1.0.0",
+  "description": "Extremely Enhance This Prompt Before Executing It. Rewrites raw prompts into battle-hardened specifications with hard invariants, verification gates, and Red-Team rigor, then pauses for your 'go' before executing.",
+  "author": {
+    "name": "Brandon / Vox Holdings",
+    "url": "https://LiaisonReply.com"
+  },
+  "homepage": "https://LiaisonReply.com",
+  "repository": "https://github.com/Vox-Holdings/eetpbei-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/eetpbei Audit our auth flow and fix any token refresh edge cases",
+    "/eetpbei Write a launch-ready landing page hero for my SaaS app",
+    "/eetpbei Build a migration plan to upgrade our database with zero downtime"
+  ]
+}
